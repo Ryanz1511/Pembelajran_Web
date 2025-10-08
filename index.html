@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan HTML/CSS/Javascript</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- baris1: Header  -->
+    <header class="header">
+      <h1 class="header-title">Template Admin</h1>
+      <div  class="user-info">
+        <span>Selamat datang, Admin!</span>
+        <a href="#" class="logout-btn">Logout</a>
+      </div>
+    </header>
+    <!-- baris2: Menu dan kontent -->
+    <div class="container">
+      <!-- baris2 kolum1 : Menu -->
+      <aside class="sidebar">
+        <nav>
+          <h2 class="sidebar-title">Menu Utama</h2>
+          <ul>
+            <li><a href="#" class="menu-item">Dashboard</a></li>
+            <li><a href="#" class="menu-item">User</a></li>
+            <li><a href="#" class="menu-item">Products</a></li>
+            <li><a href="#" class="menu-item">Reports</a></li>
+            <li><a href="#" class="menu-item">Settings</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <!-- baris2 kolum2 : konten -->
+      <main class="main-content">
+        <h2 class="content-title">Dasboard</h2>
+        <div class="content-wrapper">
+          <p>Selamat datang di dashboard admin.</p>
+          <div class="stats-grid">
+            <div class="stat-card card-blue">
+              <h3>Total Users</h3>
+              <p>10</p>
+            </div>
+            <div class="stat-card card-green">
+              <h3>Total Products</h3>
+              <p>567</p>
+            </div>
+            <div class="stat-card card-yellow">
+              <h3>Sales Today</h3>
+              <p>34</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <!-- baris3 :Footer -->
+    <footer class="footer">
+      <p>Copyright &copy; 2025 | Muhammad Ryan</p>
+    </footer>
+  </body>
+</html>
