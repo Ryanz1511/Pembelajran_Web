@@ -49,6 +49,47 @@
               <p>34</p>
             </div>
           </div>
+          <br />
+          <hr />
+          <p id="paragprafTarget">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem,
+            sint unde quis omnis nemo repellendus ab hic porro amet iste
+            quisquam. Reprehenderit iste quibusdam voluptatem excepturi delectus
+            possimus nostrum perferendis.
+          </p>
+          <button id="tombolUbah" class="logout-btn">Ubah Teks</button>
+          <br />
+          <hr />
+          <div class="galeri-container">
+            <h2>Galeri Pemandandangan</h2>
+            <img
+              id="gambarBesar"
+              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500"
+              alt="Gambar Pemandangan danau yang luas"
+            />
+            <div class="tumbnails">
+              <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=100"
+                alt="Gambar Pemandangaban danau yang luas"
+                class="tumbnail"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=100"
+                alt="gambar pemandangan hutan berkabut dari atas"
+                class="tumbnail"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=100"
+                alt="Gambar Pemandangan gunung dengan danau biru"
+                class="tumbnail"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=100"
+                alt="Gambar air terjun deras di antara bebatuan"
+                class="tumbnail"
+              />
+            </div>
+          </div>
         </div>
       </main>
     </div>
@@ -56,5 +97,53 @@
     <footer class="footer">
       <p>Copyright &copy; 2025 | Muhammad Ryan</p>
     </footer>
+    <script>
+      const tombolGaya = document.getElementById("tombolUbah");
+      const paragrafGaya = document.getElementById("paragprafTarget");
+
+      tombolGaya.addEventListener("click", function () {
+        // ubah teks
+        paragrafGaya.innerHTML = " Teks dan gaya berhasil diubah!";
+
+        // ubah warna teks sesuai tema (biru cerah)
+        paragrafGaya.style.color = "#00bfff";
+
+        // ubah ukuran font lebih besar dan tegas
+        paragrafGaya.style.fontSize = "18px";
+        paragrafGaya.style.fontWeight = "600";
+
+        // ubah latar belakang dengan gradasi lembut
+        paragrafGaya.style.background =
+          "linear-gradient(90deg, #e0f7ff, #f8fdff)";
+
+        // tambahkan padding dan border agar terlihat elegan
+        paragrafGaya.style.padding = "12px 18px";
+        paragrafGaya.style.borderRadius = "10px";
+        paragrafGaya.style.border = "1px solid rgba(0,191,255,0.3)";
+
+        // tambahkan efek transisi lembut
+        paragrafGaya.style.boxShadow = "0 2px 10px rgba(0,191,255,0.2)";
+      });
+
+      // js untuk fungsionalitas galeri
+
+      // 1.pilih elemen gambar besar
+      const gambarBesar = document.getElementById("gambarBesar");
+      // 2. pilih semua elemen tumbnail
+      const tumbnails = document.querySelectorAll(".tumbnail");
+      // 3. tambahkan event click pada setiap tumbnail
+      tumbnails.forEach((tumb) => {
+        tumb.addEventListener("click", function () {
+          // ambil url thumbnail yang diklik
+          const sumberGambarKecil = tumb.src;
+          // ubah resolusi ke versi besar (ganti w=100 jadi w=500)
+          const sumberGambarBesar = sumberGambarKecil.replace("w=100", "w=500");
+          // ubah gambar besar dan alt-nya
+          gambarBesar.src = sumberGambarBesar;
+          gambarBesar.alt = tumb.alt;
+        });
+      });
+    </script>
   </body>
 </html>
+00
